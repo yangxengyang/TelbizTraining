@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package blogserviceproto;
+
+    // The blog service definition. 
+service BlogServiceProto {
+    rpc SaveBlogAsync (BodyRequest) returns (BodyResponse);
+    rpc GetBlogByIdAsync (BodyRequest) returns (BodyResponse);
+    rpc ListBlogAsync (EmptyRequest) returns (BodyResponse);
+    rpc UpdateBlogAsync (BodyRequest) returns (BodyResponse);
+    rpc DeleteBlogAsync (BodyRequest) returns (BodyResponse);
+}
+
+// The request message for empty parameters.
+message EmptyRequest {
+}
+
+// The request message containing the content.
+message BodyRequest {
+    string Content = 1;
+}
+
+// The response message containing the content.
+message BodyResponse {
+    string Content = 1;
+    bool IsSuccess = 2;
+    string Detail = 3;
+}

@@ -13,4 +13,5 @@
   </Project>
   <Project Path="Identity/Identity.csproj" Id="fce01ad9-859b-4a77-8de8-f8cb18d76b6b" />
   <Project Path="Shared/Shared.csproj" />
+  <Project Path="UnitTest-api/UnitTest-api.csproj" Id="01756069-9dab-4f54-a77d-2b973fb90dd7" />
 </Solution>
